@@ -17,8 +17,8 @@ venv/
 .DS_Store
 Thumbs.db
 
-# Dados e resultados locais
-/dados/*
-!/dados/.gitkeep
-/modelos/*
-!/modelos/.gitkeep
+# Dados e modelos gerados localmente
+/02_projeto_classificacao/dados/*
+!/02_projeto_classificacao/dados/.gitkeep
+/02_projeto_classificacao/modelos/*
+!/02_projeto_classificacao/modelos/.gitkeep

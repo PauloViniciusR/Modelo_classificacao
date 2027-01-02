@@ -1,6 +1,13 @@
 # Classificação em Machine Learning
 
-Base de estudos de classificação com Python e scikit-learn. O ponto de partida é o notebook [01_classificacao.ipynb](notebooks/01_classificacao.ipynb).
+Estudos de classificação em Python e scikit-learn. Comece pelos modelos lineares e depois acompanhe a análise exploratória do projeto.
+
+## Módulos
+
+| Módulo | Conteúdo | Primeiro notebook |
+| --- | --- | --- |
+| [01 · Fundamentos](01_fundamentos/) | Classificação, Perceptron, sigmoide, regressão logística e SGD | [Introdução à classificação](01_fundamentos/01_classificacao.ipynb) |
+| [02 · Projeto de classificação](02_projeto_classificacao/) | Análise exploratória da base de câncer de mama | [Análise exploratória](02_projeto_classificacao/notebooks/01_eda.ipynb) |
 
 ## Ambiente
 
@@ -9,24 +16,4 @@ O `environment.yml` usa o mesmo ambiente Conda do projeto de regressão. Se `mac
 ```bash
 conda env create -f environment.yml
 conda activate machine_learn
-```
-
-## Organização
-
-- `notebooks/`: estudos e experimentos.
-- `src/classificacao/`: caminhos do projeto, montagem de pipelines e organização de resultados.
-- `dados/`, `modelos/`, `relatorios/` e `referencias/`: arquivos dos próximos experimentos.
-
-Para importar o pacote em um notebook, adicione `src/` ao caminho do Python:
-
-```python
-import sys
-from pathlib import Path
-
-raiz = Path.cwd()
-if raiz.name == "notebooks":
-    raiz = raiz.parent
-sys.path.insert(0, str(raiz / "src"))
-
-from classificacao.modelos import construir_pipeline_modelo
 ```
